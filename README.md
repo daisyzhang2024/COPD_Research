@@ -13,7 +13,7 @@ Each recording is turned into 13 acoustic measurements that stand in for these c
 
 | File | Purpose |
 |---|---|
-| `Cough-COPD(CC).rar` | Original dataset archive |
+| `Cough-COPD(CC).rar` | Original dataset archive (**not in git**, see below) |
 | `open_rar.py` | Extracts the archive into `extracted_data/` |
 | `extracted_data/Cough-COPD(CC)/{train,test}/{COPD,Healthy}/*.wav` | Extracted recordings |
 | `cough_models.py` | Feature extraction, model training and evaluation (the whole analysis) |
@@ -32,7 +32,10 @@ python3 -m venv .venv
 
 `soundfile` needs the system `libsndfile` library. Its pip wheels include it on macOS, Windows and most Linux systems.
 
-### 2. Extract the audio
+### 2. Get and extract the audio
+
+The dataset is not in this repository because it is too large for GitHub: the archive is 524 MB and the extracted audio is 1.1 GB. Both are listed in `.gitignore`. Get a copy of `Cough-COPD(CC).rar` and put it in the project's top folder.
+
 
 Skip this step if `extracted_data/` already exists.
 

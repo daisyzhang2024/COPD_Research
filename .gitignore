@@ -1,0 +1,5 @@
+# Dataset (too large for GitHub; obtain separately, see README)
+*.rar
+extracted_data/
+.venv/
+__pycache__/
