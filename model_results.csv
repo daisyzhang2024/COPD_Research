@@ -1,0 +1,6 @@
+model,CV_AUC,Test_AUC,Test_Acc,Test_BalAcc,Test_F1,Sensitivity,Specificity
+Linear Regression,0.76,0.77,0.663,0.714,0.561,0.822,0.606
+Ridge Regression,0.76,0.77,0.663,0.714,0.561,0.822,0.606
+Logistic Regression,0.761,0.764,0.645,0.674,0.52,0.733,0.614
+Random Forest,0.788,0.836,0.814,0.781,0.667,0.711,0.85
+Gradient Boosting,0.78,0.821,0.797,0.733,0.607,0.6,0.866

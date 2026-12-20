@@ -9,6 +9,3 @@ with rarfile.RarFile("Cough-COPD(CC).rar") as rf:
     # Extract all files to a folder
     rf.extractall("./extracted_data")
 
-# Read the extracted dataset
-df = pd.read_csv("./extracted_data/data.csv")
-print(df.head())
