@@ -34,7 +34,7 @@ python3 -m venv .venv
 
 ### 2. Get and extract the audio
 
-The dataset is not in this repository because it is too large for GitHub: the archive is 524 MB and the extracted audio is 1.1 GB. Both are listed in `.gitignore`. Get a copy of `Cough-COPD(CC).rar` and put it in the project's top folder.
+The dataset is not in this repository because it is too large for GitHub: the archive is 524 MB and the extracted audio is 1.1 GB. Both are listed in `.gitignore`. Download `Cough-COPD(CC).rar` from Zenodo (https://zenodo.org/records/14881818) and put it in the project's top folder.
 
 
 Skip this step if `extracted_data/` already exists.
